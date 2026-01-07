@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for size in 16 48 128)",
+      "Bash(do convert -size $sizex$size xc:\"#4285f4\" \"icon$size.png\")",
+      "Bash(done)"
+    ]
+  }
+}
